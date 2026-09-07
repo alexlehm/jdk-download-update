@@ -9,7 +9,7 @@ sub wget
 {
   my ($url, $localfile)=@_;
 
-  system("wget -O downloads/$localfile $url");
+  system("wget -nc -O downloads/$localfile $url");
 }
 
 sub file

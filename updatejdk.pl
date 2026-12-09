@@ -46,4 +46,9 @@ foreach my $version (@ARGV)
     next;
   }
   system("unzip downloads/$zipfile");
+  open(FILE, ">", "\\Tools\\jdk$version.cmd");
+  print FILE "set JAVA_HOME=C:\\Tools\\jdk\\$package_name
+set PATH=%JAVA_HOME%\\bin;%PATH%
+";
+  close FILE;
 }
